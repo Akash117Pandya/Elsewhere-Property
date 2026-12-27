@@ -66,9 +66,11 @@ No environment variables are required for the demo build. Keep any future API ke
 
 ## Deployment
 
-The project is configured for GitHub Pages under the `/elsewhere/` base path using HashRouter. Push to `main` to trigger the GitHub Actions workflow in `.github/workflows/deploy.yml`.
+The project is configured for GitHub Pages under the `/Elsewhere-Property/` base path using HashRouter. Push to `main` to trigger the GitHub Actions workflow in `.github/workflows/deploy.yml`. In the repository settings, set Pages source to GitHub Actions.
 
-Live website: https://akash117pandya.github.io/elsewhere/
+Repository: https://github.com/Akash117Pandya/Elsewhere-Property
+
+Live website: https://akash117pandya.github.io/Elsewhere-Property/
 
 ## Current demo limitations
 
