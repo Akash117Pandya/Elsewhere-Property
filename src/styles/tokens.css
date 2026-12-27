@@ -1,0 +1,99 @@
+/* ─── Elsewhere design tokens ───────────────────────────────────────────── */
+:root {
+  /* Canvas & surfaces */
+  --bg: #F8FAF7;
+  --bg-soft: #E8F5F2;
+  --bg-sand: #E8F5F2;
+  --surface: #FFFFFF;
+  --surface-warm: #F8FAF7;
+  --surface-sage: #E8F5F2;
+
+  /* Brand */
+  --emerald-deep: #233B3B;
+  --forest: #087E83;
+  --forest-deep: #233B3B;
+  --forest-mid: #35BFC0;
+  --forest-soft: #E8F5F2;
+  --forest-line: #BDEBE5;
+  --ocean: #087E83;
+  --aqua: #35BFC0;
+  --sea-mist: #BDEBE5;
+  --pale-aqua: #E8F5F2;
+  --warm-ivory: #F8FAF7;
+  --deep-teal: #233B3B;
+  --muted-sand: #D7C6A5;
+
+  /* Ink */
+  --charcoal: #233B3B;
+  --ink-soft: #2F4A4A;
+  --muted: #4A6B6B;
+  --muted-light: #7FA8A8;
+
+  /* Accent */
+  --champagne: #D7C6A5;
+  --champagne-soft: #F2EADC;
+  --gold: #D7C6A5;
+  --gold-soft: #F2EADC;
+  --clay: #D7C6A5;
+  --clay-deep: #087E83;
+  --clay-soft: #E8F5F2;
+
+  /* Feedback */
+  --danger: #B4473A;
+  --danger-soft: #F9E6E2;
+  --success: #2F7D5C;
+
+  /* Lines */
+  --line: #E7E2D8;
+  --line-strong: #D7D0C3;
+
+  /* Sage */
+  --sage: #A8B8AC;
+  --sage-soft: #EDF1EE;
+
+  /* Type */
+  --font-sans: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', ui-sans-serif, system-ui,
+    -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+
+  /* Radius */
+  --r-xs: 10px;
+  --r-sm: 14px;
+  --r-md: 18px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(23, 60, 50, 0.04), 0 2px 8px rgba(23, 60, 50, 0.03);
+  --shadow-sm: 0 10px 28px rgba(23, 60, 50, 0.07);
+  --shadow-md: 0 22px 52px rgba(20, 42, 34, 0.11);
+  --shadow-lg: 0 34px 84px rgba(16, 32, 26, 0.16);
+
+  /* Glass & spatial */
+  --glass-bg: rgba(255, 255, 255, 0.16);
+  --glass-bg-strong: rgba(255, 255, 255, 0.24);
+  --glass-border: rgba(255, 255, 255, 0.32);
+  --glass-dark: rgba(35, 59, 59, 0.55);
+  --glass-blur: 18px;
+  --glass-blur-strong: 28px;
+  --depth-1: 0 8px 32px rgba(35, 59, 59, 0.16);
+  --depth-2: 0 24px 60px rgba(35, 59, 59, 0.24);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layout */
+  --container: 1240px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --nav-h: 72px;
+}
+
+/* Dark theme surfaces (optional) */
+.tw-scope[data-theme='dark'] {
+  --bg: #0F1F1A;
+  --surface: #173C32;
+  --charcoal: #FAF9F6;
+}
